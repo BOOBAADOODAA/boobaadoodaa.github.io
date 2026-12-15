@@ -66,9 +66,11 @@ section:not(.navbar) {
 
 }
 
-#theme-toggle {
-    position: fixed
-    top: 0.5em;
+#theme-toggle,
+#return-to-map {
+    display: block;
+    width: fit-content;
+    margin-bottom: 0.5em;
     padding: 1em 1em;
     background-color: var(--theme-ink);
     color: var(--theme-paper);
