@@ -68,7 +68,7 @@ section:not(.navbar) {
 
 #theme-toggle,
 #return-to-map {
-    display: block;
+    display: inline-block;
     width: fit-content;
     margin-bottom: 0.5em;
     padding: 1em 1em;
@@ -80,7 +80,7 @@ section:not(.navbar) {
 }
 
 #theme-toggle {
-    margin-left: auto;
+    float: right;
 }
 
 body {
