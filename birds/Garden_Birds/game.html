@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+    <head>
+        <link href="css/main.css" rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css?family=Montserrat"
+            rel="stylesheet"
+        />
+        <script src="js/theme.js" defer></script>
+        <script src="js/game.js" defer></script>
+        <title>UK Garden Birds - Guess the Bird</title>
+    </head>
+    <body>
+        <a href="#" id="theme-toggle">Switch Theme</a>
+        <a href="../index.html" id="return-to-map">Return to Map</a>
+        <section class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="buzzards-and-hawks.html">Tits &amp; Finches</a>
+                </li>
+                <li><a href="harriers.html">Thrushes</a></li>
+                <li><a href="falcons.html">Sparrows</a></li>
+                <li><a href="owls.html">Woodland</a></li>
+                <li><a href="eagles.html">Corvids</a></li>
+                <li><a class="active" href="game.html">Guess the Bird</a></li>
+            </ul>
+        </section>
+        <section class="bird">
+            <h1>Guess the Bird Game</h1>
+            <section class="quizheadline">
+                <h4>Click the picture to Start The Quiz</h4>
+                <section class="together">
+                    <a href="#" id="start-quiz"
+                        ><img src="img/game-link.jpg"
+                    /></a>
+                    <section class="intstructions">
+                        <h4>Instructions</h4>
+                        <p>
+                            This is a simple multiple choice quiz. To play,
+                            click the question mark. You will get a picture and
+                            three options of what garden bird it will be. This
+                            will happen five times, and then you will get a
+                            score.
+                        </p>
+                    </section>
+                </section>
+                <template id="questions">
+                    <fieldset disabled>
+                        <img class="quiz-img" />
+                        <p>
+                            <input type="button" class="a" value="a1" />
+                            <input type="button" class="a" value="a2" />
+                            <input type="button" class="a" value="a3" />
+                        </p>
+                    </fieldset>
+                </template>
+                <section class="quiz">
+                    <h3>What Is This Bird?</h3>
+                    <form id="quiz"></form>
+                    <section class="t_response hidden" id="good">
+                        <p>
+                            Great Job! Your score was
+                            <label id="score_good"></label> out of 5. Click the
+                            button below if you would like to try again!
+                            <a href="game.html">Try again</a>
+                        </p>
+                    </section>
+                    <section class="t_response hidden" id="bad">
+                        <p>
+                            Nice try! Your score was
+                            <label id="score_bad"></label> out of 5. It looks
+                            like you need to revise a bit more, so click this
+                            button to see my other pages.
+                            <a href="index.html"> Revision</a>
+                        </p>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </body>
+</html>
